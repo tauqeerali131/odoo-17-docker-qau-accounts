@@ -1,0 +1,66 @@
+<odoo>
+    <data>
+        <!-- Define the dashboard kanban view -->
+        <record id="view_qau_dashboard_kanban" model="ir.ui.view">
+            <field name="name">qau.dashboard.kanban</field>
+            <field name="model">qau.dashboard</field>
+            <field name="arch" type="xml">
+                <kanban class="o_kanban_dashboard">
+                    
+                    <templates>
+                        <t t-name="kanban-box">
+
+                            <div class="o_kanban_row">
+                                <div class="oe_kanban_global_click o_kanban_record col-4" style="padding: 10px;">
+                                    <div class="o_kanban_primary_center" style="height: 150px; display: flex; align-items: center; justify-content: center; text-align: center;">
+                                        <a href="#" onclick="window.location.href='web#action=100&amp;model=accounting.year&amp;view_type=list&amp;menu_id=93';return false;" class="btn btn-primary" style="width: 100%;">Accounting Years</a>
+                                    </div>
+                                </div>
+                                <div class="oe_kanban_global_click o_kanban_record col-4" style="padding: 10px;">
+                                    <div class="o_kanban_primary_center" style="height: 150px; display: flex; align-items: center; justify-content: center; text-align: center;">
+                                        <a href="#" onclick="window.location.href='web#action=101&amp;model=budget.head&amp;view_type=list&amp;menu_id=95';return false;" class="btn btn-primary" style="width: 100%;">Budget Heads</a>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="o_kanban_row">
+
+                                <div class="oe_kanban_global_click o_kanban_record col-4" style="padding: 10px;">
+                                    <div class="o_kanban_primary_center" style="height: 150px; display: flex; align-items: center; justify-content: center; text-align: center;">
+                                        <a href="#" onclick="window.location.href='web#action=97&amp;model=qau.faculty&amp;view_type=list&amp;menu_id=90';return false;" class="btn btn-primary" style="width: 100%;">Faculty</a>
+                                    </div>
+                                </div>
+                                <div class="oe_kanban_global_click o_kanban_record col-4" style="padding: 10px;">
+                                    <div class="o_kanban_primary_center" style="height: 150px; display: flex; align-items: center; justify-content: center; text-align: center;">
+                                        <a href="#" onclick="window.location.href='web#action=98&amp;model=qau.dep&amp;view_type=list&amp;menu_id=91';return false;" class="btn btn-primary" style="width: 100%;">Department</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="o_kanban_row">
+                                <div class="oe_kanban_global_click o_kanban_record col-4" style="padding: 10px;">
+                                    <div class="o_kanban_primary_center" style="height: 150px; display: flex; align-items: center; justify-content: center; text-align: center;">
+                                        <a href="#" onclick="window.location.href='web#action=106&amp;model=payment.details&amp;view_type=list&amp;menu_id=97';return false;" class="btn btn-primary" style="width: 100%;">Payments</a>
+                                    </div>
+                                </div>
+                                <div class="oe_kanban_global_click o_kanban_record col-4" style="padding: 10px;">
+                                    <div class="o_kanban_primary_center" style="height: 150px; display: flex; align-items: center; justify-content: center; text-align: center;">
+                                        <a href="#" onclick="window.location.href='web#action=102&amp;model=reappropriation.budget&amp;view_type=list&amp;menu_id=96';return false;" class="btn btn-primary" style="width: 100%;">Reappropriation</a>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+
+        <!-- Define the dashboard action -->
+        <record id="action_dashboard_kanban" model="ir.actions.act_window">
+            <field name="name">QAU Dashboard</field>
+            <field name="res_model">qau.dashboard</field>
+            <field name="view_mode">kanban</field>
+            <field name="view_id" ref="view_qau_dashboard_kanban"/>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,66 @@
+<odoo>
+    <!-- Form View -->
+    <record id="view_payment_form" model="ir.ui.view">
+        <field name="name">payment.details.form</field>
+        <field name="model">payment.details</field>
+        <field name="arch" type="xml">
+            <form string="Payment Details">
+                <sheet>
+                    <group>
+                        <field name="mode_of_payment"/>
+                        <field name="title_of_account"/>
+                        <field name="code_of_account" readonly="1"/>
+                        <field name="budget_provision" readonly="1"/>
+                        <field name="accounting_year_id" readonly="1"/>
+                        <field name="faculty_id"/>
+                        <field name="department_id"/>
+                        <field name="favouring"/>
+                        <field name="narration"/>
+                        <separator string="Amount of this bill"/>
+                        <field name="amount_of_supplies"/>
+                        <field name="amount_of_services"/>
+                        <field name="total_amount" readonly="1"/>
+                        <separator string="Deductions"/>
+                        <field name="income_tax_on_supplies"/>
+                        <field name="income_tax_on_services"/>
+                        <field name="gst"/>
+                        <field name="penalty"/>
+                        <field name="security"/>
+                        <field name="total_deduction" readonly="1"/>
+                        <field name="net_payable" readonly="1"/>
+                    </group>
+                    <footer>
+                        <button string="Make Payment" type="object" name="action_make_payment" class="btn-primary"/>
+                    </footer>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Tree View -->
+    <record id="view_payment_tree" model="ir.ui.view">
+        <field name="name">payment.details.tree</field>
+        <field name="model">payment.details</field>
+        <field name="arch" type="xml">
+            <tree string="Payment Details">
+                <field name="mode_of_payment"/>
+                <field name="title_of_account"/>
+                <field name="faculty_id"/>
+                <field name="department_id"/>
+                <field name="amount_of_supplies"/>
+                <field name="amount_of_services"/>
+                <field name="total_amount" readonly="1"/>
+                <field name="total_deduction" readonly="1"/>
+                <field name="net_payable" readonly="1"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- Action -->
+    <record id="action_payment_details" model="ir.actions.act_window">
+        <field name="name">Payment Details</field>
+        <field name="res_model">payment.details</field>
+        <field name="view_mode">tree,form</field>
+        <field name="view_id" ref="view_payment_tree"/>
+    </record>
+</odoo>

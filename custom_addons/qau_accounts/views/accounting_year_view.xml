@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <!-- Accounting Years form view -->
+        <record id="view_accounting_year_form" model="ir.ui.view">
+            <field name="name">accounting.year.form</field>
+            <field name="model">accounting.year</field>
+            <field name="arch" type="xml">
+                <form string="Accounting Year">
+                    <sheet>
+                        <group>
+                            <field name="name" readonly="1"/>
+                            <field name="start_date" readonly="1"/>
+                            <field name="end_date" readonly="1"/>
+                            <field name="status" readonly="1"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <!-- Accounting Years tree view -->
+        <record id="view_accounting_year_tree" model="ir.ui.view">
+            <field name="name">accounting.year.tree</field><field name="model">accounting.year</field>
+            <field name="arch" type="xml">
+        <!-- Corrected Tree View Definition -->
+                <tree string="Accounting Year">
+                    <field name="name"/>
+                    <field name="start_date"/>
+                    <field name="end_date"/>
+                    <field name="status"/>
+                    <button name="seal_accounting_year" invisible="status!= 'active'" string="Sealed" type="object" class="oe_highlight" groups="base.group_system"/>
+                </tree>
+            </field>
+        </record>
+
+
+        <record id="action_accounting_years" model="ir.actions.act_window">
+            <field name="name">Accounting Years</field>
+            <field name="res_model">accounting.year</field>
+            <field name="view_mode">tree,form</field>
+            <field name="view_id" ref="view_accounting_year_tree"/>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Odoo
+.odoo
+*.log
+
+# Docker
+db_data/
+*.env
+
+# OS
+.DS_Store

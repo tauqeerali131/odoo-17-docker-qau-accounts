@@ -1,0 +1,18 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+qau_accounts.access_qau_faculty_admin,Access QAU Faculty Admin,qau_accounts.model_qau_faculty,base.group_system,1,1,1,1
+qau_accounts.access_qau_dep_admin,Access QAU Department Admin,qau_accounts.model_qau_dep,base.group_system,1,1,1,1
+qau_accounts.access_qau_dashboard_admin,Access QAU Dashboard Admin,qau_accounts.model_qau_dashboard,base.group_system,1,0,0,0
+qau_accounts.access_accounting_year_admin,Access Accounting Year Admin,qau_accounts.model_accounting_year,base.group_system,1,1,1,0
+qau_accounts.access_budget_head_admin,Access Budget Head Admin,qau_accounts.model_budget_head,base.group_system,1,1,1,1
+access_reappropriation_budget_admin,reappropriation.budget admin,model_reappropriation_budget,base.group_system,1,1,1,1
+access_payment_admin,payment.details admin,model_payment_details,base.group_system,1,1,1,1
+access_action_log_admin,action.log Admin,model_action_log,base.group_system,1,0,1,0
+
+qau_accounts.access_qau_faculty_user,Access QAU Faculty User,qau_accounts.model_qau_faculty,base.group_user,1,0,0,0
+qau_accounts.access_qau_dep_user,Access QAU Department User,qau_accounts.model_qau_dep,base.group_user,1,0,0,0
+qau_accounts.access_qau_dashboard_user,Access QAU Dashboard User,qau_accounts.model_qau_dashboard,base.group_user,1,0,0,0
+qau_accounts.access_accounting_year_user,Access Accounting Year User,qau_accounts.model_accounting_year,base.group_user,1,0,0,0
+qau_accounts.access_budget_head_user,Access Budget Head User,qau_accounts.model_budget_head,base.group_user,1,1,0,0
+access_reappropriation_budget_user,reappropriation.budget user,model_reappropriation_budget,base.group_user,1,0,0,0
+access_payment_user,payment.details user,model_payment_details,base.group_user,1,1,1,0
+access_action_log_user,action.log User,model_action_log,base.group_user,1,0,1,0

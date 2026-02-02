@@ -1,0 +1,30 @@
+<odoo>
+    <data>
+        <!-- Tree View for Action Logs -->
+        <record id="view_action_log_tree" model="ir.ui.view">
+            <field name="name">action.log.tree</field>
+            <field name="model">action.log</field>
+            <field name="arch" type="xml">
+                <tree string="Action Logs">
+                    <field name="name"/>
+                    <field name="action_time"/>
+                    <field name="user_id"/>
+                    <field name="model_name"/>
+                    <field name="record_id"/>
+                    <field name="action_type"/>
+                    <field name="details"/>
+                </tree>
+            </field>
+        </record>
+
+        <!-- Action for Action Logs -->
+        <record id="action_action_logs" model="ir.actions.act_window">
+            <field name="name">Action Logs</field>
+            <field name="res_model">action.log</field>
+            <field name="view_mode">tree</field>
+        </record>
+
+        <!-- Menu Item for Action Logs -->
+
+    </data>
+</odoo>

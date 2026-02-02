@@ -1,0 +1,21 @@
+<odoo>
+    <record id="module_category_qau_accounts" model="ir.module.category">
+        <field name="name">Qau Accounts</field>
+        <field name="description">Help you manage the QAU Accounts Module</field>
+        <field name="sequence">50</field>
+    </record>
+
+    <record id="group_account_user" model="res.groups">
+        <field name="name">User: Manage Transactions</field>
+        <field name="category_id" ref="qau_accounts.module_category_qau_accounts"/>
+        <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+        <field name="users" eval="[Command.link(ref('base.user_demo'))]"/>
+    </record>
+
+    <record id="group_account_manager" model="res.groups">
+        <field name="name">Manager: Manage QAU Accounts</field>
+        <field name="category_id" ref="qau_accounts.module_category_qau_accounts"/>
+        <field name="implied_ids" eval="[(4, ref('qau_accounts.group_account_user'))]"/>
+        <field name="users" eval="[(4, ref('base.user_admin'))]"/>
+    </record>
+</odoo>

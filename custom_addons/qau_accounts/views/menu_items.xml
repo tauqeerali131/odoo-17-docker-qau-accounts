@@ -1,0 +1,30 @@
+<odoo>
+    <data>
+        <!-- Root menu item with action pointing to dashboard -->
+        <menuitem id="menu_root_qau_accounts" name="QAU Accounts" action="qau_accounts.action_dashboard_kanban" web_icon="qau_accounts,static/description/icon.png" sequence="10"/>
+
+        <!-- Accounting Years menu item -->
+        <menuitem id="menu_accounting_year_root" name="Accounting Years" parent="menu_root_qau_accounts" action="action_accounting_years" sequence="20"/>
+
+        <!-- Budget Heads menu item -->
+        <menuitem id="menu_budget_head" name="Budget Heads" parent="menu_root_qau_accounts" action="action_budget_head" sequence="30"/>
+
+        <!-- Reappropriation Budgets menu item -->
+        <menuitem id="menu_reappropriation_budget" name="Reappropriation Budgets" parent="menu_root_qau_accounts" action="action_reappropriation_budget" sequence="40"/>
+
+        <!-- Payments menu item -->
+        <menuitem id="menu_payment_details" name="Payments" parent="menu_root_qau_accounts" action="qau_accounts.action_payment_details" sequence="50"/>
+
+        <!-- Logs menu item -->
+        <menuitem id="menu_qau_logs" name="QAU Logs" parent="menu_root_qau_accounts" action="action_action_logs" sequence="60"/>
+
+        <!-- Submenu for "Others" under the root menu -->
+        <menuitem id="menu_qau_accounts" name="Others" parent="menu_root_qau_accounts" sequence="70"/>
+
+        <!-- Action menu item under the "Others" submenu -->
+        <menuitem id="menu_faculty" name="Faculty" parent="menu_qau_accounts" action="qau_faculty" sequence="80"/>
+
+        <!-- New menu item for Departments under the "Others" submenu -->
+        <menuitem id="menu_departments" name="Departments" parent="menu_qau_accounts" action="qau_dep" sequence="90"/>
+    </data>
+</odoo>
