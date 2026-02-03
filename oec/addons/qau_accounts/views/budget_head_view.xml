@@ -1,0 +1,43 @@
+<odoo>
+    <record id="view_budget_head_tree" model="ir.ui.view">
+        <field name="name">budget.head.tree</field>
+        <field name="model">budget.head</field>
+        <field name="arch" type="xml">
+            <tree string="Budget Heads">
+                <field name="code"/>
+                <field name="title"/>
+                <field name="provision"/>
+                <field name="expenditure"/>
+                <field name="balance"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_budget_head_form" model="ir.ui.view">
+        <field name="name">budget.head.form</field>
+        <field name="model">budget.head</field>
+        <field name="arch" type="xml">
+            <form string="Budget Head">
+                <sheet>
+                    <group>
+                        <field name="code"/>
+                        <field name="title"/>
+                        <field name="provision"/>
+             
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_budget_head" model="ir.actions.act_window">
+        <field name="name">Budget Heads</field>
+        <field name="res_model">budget.head</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p class="oe_view_nocontent_create">
+                Click to create a new budget head.
+            </p>
+        </field>
+    </record>
+</odoo>

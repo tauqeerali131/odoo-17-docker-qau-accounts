@@ -1,0 +1,46 @@
+<odoo>
+    <record id="view_reappropriation_budget_form" model="ir.ui.view">
+        <field name="name">reappropriation.budget.form</field>
+        <field name="model">reappropriation.budget</field>
+        <field name="arch" type="xml">
+            <form string="Reappropriation of Budget">
+                <group>
+                    <field name="accounting_year_id"/>
+                    <field name="debit_budget_head"/>
+                    <field name="debit_balance" readonly="1"/>
+                    <field name="credit_budget_head"/>
+                    <field name="credit_balance" readonly="1"/>
+                    <field name="amount"/>
+                    <field name="date"/>
+                </group>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_reappropriation_budget_tree" model="ir.ui.view">
+        <field name="name">reappropriation.budget.tree</field>
+        <field name="model">reappropriation.budget</field>
+        <field name="arch" type="xml">
+            <tree string="Reappropriation Budgets">
+                <field name="accounting_year_id"/>
+                <field name="debit_budget_head"/>
+                <field name="debit_balance"/>
+                <field name="credit_budget_head"/>
+                <field name="credit_balance"/>
+                <field name="amount"/>
+                <field name="date"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="action_reappropriation_budget" model="ir.actions.act_window">
+        <field name="name">Reappropriation Budgets</field>
+        <field name="res_model">reappropriation.budget</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p class="oe_view_nocontent_create">
+                Click to create a new reappropriation budget.
+            </p>
+        </field>
+    </record>
+</odoo>

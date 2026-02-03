@@ -1,0 +1,8 @@
+<!-- qau_accounts/static/src/xml/assets.xml -->
+<odoo>
+    <template id="assets_backend" name="qau_accounts assets" inherit_id="web.assets_backend">
+        <xpath expr="." position="inside">
+            <script type="text/javascript" src="/qau_accounts/static/src/js/form_button_action.js"/>
+        </xpath>
+    </template>
+</odoo>

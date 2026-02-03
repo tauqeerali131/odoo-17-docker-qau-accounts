@@ -1,0 +1,8 @@
+<!-- qau_accounts/static/src/xml/form_button_template.xml -->
+<templates id="template" xml:space="preserve">
+    <t t-name="QAUCreateBudgetHeadButton">
+        <button type="button" class="btn btn-primary">
+            Create Budget Head
+        </button>
+    </t>
+</templates>
